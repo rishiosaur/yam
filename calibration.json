@@ -1,0 +1,78 @@
+{
+  "arms": {
+    "right": {
+      "adapter_serial": "005C0051594E501820313332",
+      "offsets_counts": [
+        408,
+        -1163,
+        -1677,
+        -160,
+        -177,
+        123,
+        -1
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "joint_devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "locked_joints": [
+        1
+      ],
+      "gripper_device": 6,
+      "gripper_span_counts": -320,
+      "button_device": 6,
+      "zero_button_bit": 0,
+      "ptt_button_bit": 1
+    },
+    "left": {
+      "adapter_serial": "004A0058594E501820313332",
+      "offsets_counts": [
+        478,
+        -1023,
+        -1119,
+        -100,
+        -69,
+        -149,
+        -2
+      ],
+      "directions": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "joint_devices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "locked_joints": [
+        1
+      ],
+      "gripper_device": 6,
+      "gripper_span_counts": -320,
+      "button_device": 6,
+      "zero_button_bit": 0,
+      "ptt_button_bit": 1
+    }
+  }
+}
