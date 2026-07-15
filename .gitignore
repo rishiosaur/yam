@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Vendored reference clone of https://github.com/i2rt-robotics/i2rt (see README)
+vendor/
+
+# Runtime output
+publisher.log
